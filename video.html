@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vídeos - 2PlayStudio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barra de Navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="img/logo.png" alt="Logo 2PlayStudio" class="nav-logo-img">
+                <h2>2PlayStudio</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="loja.html" class="nav-link">Loja</a></li>
+                <li><a href="video.html" class="nav-link active">Vídeos</a></li>
+                <li><a href="login.html" class="nav-link">Login</a></li>
+                <li><a href="registro.html" class="nav-link">Registrar</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header dos Vídeos -->
+    <section class="video-header">
+        <div class="container">
+            <h1>Vídeos de Alta Conversão</h1>
+            <p>Confira nossos mods em ação e veja a qualidade dos nossos produtos</p>
+        </div>
+    </section>
+
+    <!-- Filtros de Vídeos -->
+    <section class="video-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="veiculos">Veículos</button>
+                <button class="filter-btn" data-filter="scripts">Scripts</button>
+                <button class="filter-btn" data-filter="mapas">Mapas</button>
+                <button class="filter-btn" data-filter="tutoriais">Tutoriais</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grid de Vídeos -->
+    <section class="video-grid">
+        <div class="container">
+            <div class="videos-container" id="videosContainer">
+                <!-- Vídeo 1 - Veículo -->
+                <div class="video-card" data-category="veiculos">
+                    <div class="video-thumbnail">
+                        <img src="img/video-thumb1.jpg" alt="Carro Esportivo em Ação">
+                        <div class="video-overlay">
+                            <button class="btn btn-play" onclick="playVideo('video1')">
+                                <span class="play-icon">▶</span>
+                            </button>
+                            <div class="video-duration">3:45</div>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Carro Esportivo Premium - Teste Completo</h3>
+                        <p>Veja o carro esportivo em ação nas ruas da cidade com física realista</p>
+                        <div class="video-meta">
+                            <span class="video-category">Veículo</span>
+                            <span class="video-views">2.5k visualizações</span>
+                        </div>
+                        <div class="video-actions">
+                            <a href="loja.html" class="btn btn-buy">Comprar Mod</a>
+                            <button class="btn btn-like">👍 45</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vídeo 2 - Script -->
+                <div class="video-card" data-category="scripts">
+                    <div class="video-thumbnail">
+                        <img src="img/video-thumb2.jpg" alt="Sistema de Empregos">
+                        <div class="video-overlay">
+                            <button class="btn btn-play" onclick="playVideo('video2')">
+                                <span class="play-icon">▶</span>
+                            </button>
+                            <div class="video-duration">5:20</div>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Sistema de Empregos - Demonstração</h3>
+                        <p>Demonstração completa do sistema de empregos com economia realista</p>
+                        <div class="video-meta">
+                            <span class="video-category">Script</span>
+                            <span class="video-views">1.8k visualizações</span>
+                        </div>
+                        <div class="video-actions">
+                            <a href="loja.html" class="btn btn-buy">Comprar Mod</a>
+                            <button class="btn btn-like">👍 32</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vídeo 3 - Mapa -->
+                <div class="video-card" data-category="mapas">
+                    <div class="video-thumbnail">
+                        <img src="img/video-thumb3.jpg" alt="Shopping Center">
+                        <div class="video-overlay">
+                            <button class="btn btn-play" onclick="playVideo('video3')">
+                                <span class="play-icon">▶</span>
+                            </button>
+                            <div class="video-duration">4:15</div>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Shopping Center Premium - Tour Completo</h3>
+                        <p>Faça um tour completo pelo shopping com todas as lojas e interiores</p>
+                        <div class="video-meta">
+                            <span class="video-category">Mapa</span>
+                            <span class="video-views">3.2k visualizações</span>
+                        </div>
+                        <div class="video-actions">
+                            <a href="loja.html" class="btn btn-buy">Comprar Mod</a>
+                            <button class="btn btn-like">👍 67</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vídeo 4 - Tutorial -->
+                <div class="video-card" data-category="tutoriais">
+                    <div class="video-thumbnail">
+                        <img src="img/video-thumb4.jpg" alt="Tutorial Instalação">
+                        <div class="video-overlay">
+                            <button class="btn btn-play" onclick="playVideo('video4')">
+                                <span class="play-icon">▶</span>
+                            </button>
+                            <div class="video-duration">8:30</div>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Tutorial: Como Instalar Mods FiveM</h3>
+                        <p>Guia completo para instalar e configurar mods em seu servidor</p>
+                        <div class="video-meta">
+                            <span class="video-category">Tutorial</span>
+                            <span class="video-views">5.1k visualizações</span>
+                        </div>
+                        <div class="video-actions">
+                            <a href="#" class="btn btn-secondary">Ver Tutorial</a>
+                            <button class="btn btn-like">👍 89</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vídeo 5 - Veículo -->
+                <div class="video-card" data-category="veiculos">
+                    <div class="video-thumbnail">
+                        <img src="img/video-thumb5.jpg" alt="Moto Esportiva">
+                        <div class="video-overlay">
+                            <button class="btn btn-play" onclick="playVideo('video5')">
+                                <span class="play-icon">▶</span>
+                            </button>
+                            <div class="video-duration">2:55</div>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Moto Esportiva Turbo - Teste de Velocidade</h3>
+                        <p>Teste de velocidade da moto esportiva com sistema de nitro ativado</p>
+                        <div class="video-meta">
+                            <span class="video-category">Veículo</span>
+                            <span class="video-views">1.9k visualizações</span>
+                        </div>
+                        <div class="video-actions">
+                            <a href="loja.html" class="btn btn-buy">Comprar Mod</a>
+                            <button class="btn btn-like">👍 41</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vídeo 6 - Script -->
+                <div class="video-card" data-category="scripts">
+                    <div class="video-thumbnail">
+                        <img src="img/video-thumb6.jpg" alt="Sistema de Casas">
+                        <div class="video-overlay">
+                            <button class="btn btn-play" onclick="playVideo('video6')">
+                                <span class="play-icon">▶</span>
+                            </button>
+                            <div class="video-duration">6:45</div>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Sistema de Casas - Personalização</h3>
+                        <p>Veja como personalizar casas com mobiliário e decoração</p>
+                        <div class="video-meta">
+                            <span class="video-category">Script</span>
+                            <span class="video-views">2.3k visualizações</span>
+                        </div>
+                        <div class="video-actions">
+                            <a href="loja.html" class="btn btn-buy">Comprar Mod</a>
+                            <button class="btn btn-like">👍 56</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Vídeos em Destaque -->
+    <section class="featured-videos">
+        <div class="container">
+            <h2>Vídeos em Destaque</h2>
+            <div class="featured-grid">
+                <div class="featured-video">
+                    <div class="featured-thumbnail">
+                        <img src="img/featured-video.jpg" alt="Vídeo em Destaque">
+                        <div class="featured-overlay">
+                            <button class="btn btn-play-large" onclick="playVideo('featured')">
+                                <span class="play-icon-large">▶</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="featured-info">
+                        <h3>Pack Completo Premium - Review Completo</h3>
+                        <p>Review detalhado de todos os mods incluídos no pack premium com 50% de desconto</p>
+                        <div class="featured-meta">
+                            <span class="featured-duration">12:30</span>
+                            <span class="featured-views">8.7k visualizações</span>
+                        </div>
+                        <a href="loja.html" class="btn btn-primary">Ver Pack na Loja</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>2PlayStudio</h3>
+                    <p>Os melhores mods de FiveM para sua experiência de jogo</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="loja.html">Loja</a></li>
+                        <li><a href="video.html">Vídeos</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>contato@2playstudio.com</p>
+                    <p>Discord: 2PlayStudio</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 2PlayStudio. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

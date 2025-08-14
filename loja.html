@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja - 2PlayStudio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barra de Navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="img/logo.png" alt="Logo 2PlayStudio" class="nav-logo-img">
+                <h2>2PlayStudio</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="loja.html" class="nav-link active">Loja</a></li>
+                <li><a href="video.html" class="nav-link">Vídeos</a></li>
+                <li><a href="login.html" class="nav-link">Login</a></li>
+                <li><a href="registro.html" class="nav-link">Registrar</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header da Loja -->
+    <section class="shop-header">
+        <div class="container">
+            <h1>Loja de Mods</h1>
+            <p>Descubra os melhores mods para seu servidor FiveM</p>
+        </div>
+    </section>
+
+    <!-- Filtros da Loja -->
+    <section class="shop-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="veiculos">Veículos</button>
+                <button class="filter-btn" data-filter="scripts">Scripts</button>
+                <button class="filter-btn" data-filter="mapas">Mapas</button>
+                <button class="filter-btn" data-filter="packs">Packs</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grid de Produtos -->
+    <section class="shop-products">
+        <div class="container">
+            <div class="products-grid" id="productsGrid">
+                <!-- Veículos -->
+                <div class="product-card" data-category="veiculos">
+                    <div class="product-image">
+                        <img src="img/car1.jpg" alt="Carro Esportivo">
+                        <div class="product-overlay">
+                            <button class="btn btn-preview">Preview</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Carro Esportivo Premium</h3>
+                        <p>Veículo esportivo de alta performance com física realista e som personalizado</p>
+                        <div class="product-meta">
+                            <span class="product-category">Veículo</span>
+                            <span class="product-rating">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="product-price">R$ 29,90</div>
+                        <button class="btn btn-buy" onclick="comprarMod('Carro Esportivo Premium', 29.90)">Comprar Agora</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="veiculos">
+                    <div class="product-image">
+                        <img src="img/car2.jpg" alt="Moto Esportiva">
+                        <div class="product-overlay">
+                            <button class="btn btn-preview">Preview</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Moto Esportiva Turbo</h3>
+                        <p>Moto de alta velocidade com efeitos visuais e sistema de nitro</p>
+                        <div class="product-meta">
+                            <span class="product-category">Veículo</span>
+                            <span class="product-rating">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="product-price">R$ 24,90</div>
+                        <button class="btn btn-buy" onclick="comprarMod('Moto Esportiva Turbo', 24.90)">Comprar Agora</button>
+                    </div>
+                </div>
+
+                <!-- Scripts -->
+                <div class="product-card" data-category="scripts">
+                    <div class="product-image">
+                        <img src="img/script1.jpg" alt="Sistema de Empregos">
+                        <div class="product-overlay">
+                            <button class="btn btn-preview">Preview</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Sistema de Empregos</h3>
+                        <p>Sistema completo de empregos com economia realista e progressão</p>
+                        <div class="product-meta">
+                            <span class="product-category">Script</span>
+                            <span class="product-rating">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="product-price">R$ 49,90</div>
+                        <button class="btn btn-buy" onclick="comprarMod('Sistema de Empregos', 49.90)">Comprar Agora</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="scripts">
+                    <div class="product-image">
+                        <img src="img/script2.jpg" alt="Sistema de Casas">
+                        <div class="product-overlay">
+                            <button class="btn btn-preview">Preview</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Sistema de Casas</h3>
+                        <p>Sistema de propriedades com mobiliário, decoração e personalização</p>
+                        <div class="product-meta">
+                            <span class="product-category">Script</span>
+                            <span class="product-rating">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="product-price">R$ 39,90</div>
+                        <button class="btn btn-buy" onclick="comprarMod('Sistema de Casas', 39.90)">Comprar Agora</button>
+                    </div>
+                </div>
+
+                <!-- Mapas -->
+                <div class="product-card" data-category="mapas">
+                    <div class="product-image">
+                        <img src="img/map1.jpg" alt="Shopping Center">
+                        <div class="product-overlay">
+                            <button class="btn btn-preview">Preview</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Shopping Center Premium</h3>
+                        <p>Mapa detalhado de shopping com lojas, estacionamento e interiores</p>
+                        <div class="product-meta">
+                            <span class="product-category">Mapa</span>
+                            <span class="product-rating">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="product-price">R$ 34,90</div>
+                        <button class="btn btn-buy" onclick="comprarMod('Shopping Center Premium', 34.90)">Comprar Agora</button>
+                    </div>
+                </div>
+
+                <!-- Packs -->
+                <div class="product-card" data-category="packs">
+                    <div class="product-image">
+                        <img src="img/pack1.jpg" alt="Pack Completo">
+                        <div class="product-overlay">
+                            <button class="btn btn-preview">Preview</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pack Completo Premium</h3>
+                        <p>Pacote com todos os mods da loja com desconto especial</p>
+                        <div class="product-meta">
+                            <span class="product-category">Pack</span>
+                            <span class="product-rating">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="old-price">R$ 199,90</span>
+                            <span class="new-price">R$ 99,90</span>
+                        </div>
+                        <button class="btn btn-buy" onclick="comprarMod('Pack Completo Premium', 99.90)">Comprar Agora</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Promoções -->
+    <section class="shop-promotions">
+        <div class="container">
+            <h2>Promoções Especiais</h2>
+            <div class="promotions-grid">
+                <div class="promo-banner">
+                    <img src="img/promo-banner1.jpg" alt="Promoção Veículos">
+                    <div class="promo-content">
+                        <h3>50% OFF em Veículos</h3>
+                        <p>Promoção válida até o final do mês</p>
+                        <a href="#" class="btn btn-promo">Ver Ofertas</a>
+                    </div>
+                </div>
+                <div class="promo-banner">
+                    <img src="img/promo-banner2.jpg" alt="Promoção Scripts">
+                    <div class="promo-content">
+                        <h3>Pack Scripts -30%</h3>
+                        <p>Compre 3 scripts e ganhe 30% de desconto</p>
+                        <a href="#" class="btn btn-promo">Ver Ofertas</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>2PlayStudio</h3>
+                    <p>Os melhores mods de FiveM para sua experiência de jogo</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="loja.html">Loja</a></li>
+                        <li><a href="video.html">Vídeos</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>contato@2playstudio.com</p>
+                    <p>Discord: 2PlayStudio</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 2PlayStudio. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
